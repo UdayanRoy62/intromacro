@@ -1,0 +1,57 @@
+project:
+  type: book
+  output-dir: docs          # GitHub Pages serves the site from this folder
+  resources:
+    - .nojekyll
+
+book:
+  title: "Introduction to Macroeconomics"
+  author: "Udayan Roy"
+  date: today
+  date-format: iso
+  repo-url: https://github.com/UdayanRoy62/intromacro
+  repo-branch: master
+  repo-actions: [edit, source]
+  page-navigation: true
+  chapters:
+    - index.qmd
+    - outline.qmd
+    - part: "Macroeconomic Data"
+      chapters:
+        - data.qmd
+        - natincome.qmd
+        - costofliving.qmd
+    - part: "Long-Run Macroeconomics of Real Variables"
+      chapters:
+        - long-real.qmd
+        - growth.qmd
+        - finsys.qmd
+        - unemployment.qmd
+    - part: "Long-Run Macroeconomics of Nominal Variables"
+      chapters:
+        - long-nominal.qmd
+        - monsys.qmd
+        - inflation.qmd
+    - part: "Long-Run Macroeconomics of Globalization"
+      chapters:
+        - global.qmd
+        - openecon.qmd
+        - openecon2.qmd
+    - part: "Short-Run Macroeconomics"
+      chapters:
+        - short-run.qmd
+        - ADAS.qmd
+        - ADpolicy.qmd
+
+format:
+  html:
+    from: markdown+autolink_bare_uris
+    grid:
+      sidebar-width: 240px
+      body-width: 900px
+      margin-width: 210px
+    theme: cosmo
+    css: style.css
+    toc: true
+    toc-depth: 3
+    number-depth: 6

@@ -1,0 +1,3 @@
+# The Nominal World {#long-nominal .unnumbered}
+
+The next few chapters consider the long-run behavior of nominal macroeconomic variables.

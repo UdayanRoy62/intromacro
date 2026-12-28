@@ -12,3 +12,11 @@ pre {
 pre code {
   white-space: inherit;
 }
+/* Keep long equations inside the text column; scroll them on small screens */
+mjx-container[display="true"] {
+  font-size: 95% !important;
+  min-width: 0 !important;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
