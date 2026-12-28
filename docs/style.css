@@ -14,9 +14,12 @@ pre code {
 }
 /* Keep long equations inside the text column; scroll them on small screens */
 mjx-container[display="true"] {
-  font-size: 95% !important;
+  font-size: 90% !important;
   min-width: 0 !important;
   max-width: 100%;
   overflow-x: auto;
   overflow-y: hidden;
+}
+main a {
+  overflow-wrap: anywhere;
 }
